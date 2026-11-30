@@ -1,6 +1,7 @@
 # CogSuite
 
 Code for the paper *Imperfectly Imperfect: Evaluating Graded Cognitive Diversity in LLM Persona Simulations* (NeurIPS 2026, Evaluations & Datasets track).
+https://arxiv.org/abs/2611.10508
 
 Data release (OSF): https://osf.io/h8d5s/ · Archived on Zenodo (the DOI is in the GitHub release notes and the paper) · Code licence: MIT (`LICENSE`) · Data licence: CC BY 4.0
 
