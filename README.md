@@ -12,9 +12,14 @@ CogSuite asks whether LLM agents that are given a person's profile (demographics
 - Need for Cognition (NFC-18) and Big Five personality (BFI-10);
 - two open-ended Behavioural Reflection Test (BRT) scenarios, a restaurant booking and a medication decision, coded with a fixed rubric.
 
+<img width="720" height="405" alt="Imperfectly-Imperfect_NeurIPS2026_video_5min_v3 (1)" src="https://github.com/user-attachments/assets/4cf448cd-97cb-44ff-958a-ec23b3001af8" />
+
 Agents are conditioned on profiles taken from people, either each person's own profile or one drawn from a synthetic bank fitted to them, written either as numbers (numeric format) or as words (lexical format). Their answers are compared with people's on five fidelity targets: marginal distributions, calibration (are specified traits realised?), associations among constructs, transfer to downstream BRT behaviour, and error types (correct, intuitive lure, other incorrect, missing).
 
 The human sample, the bCRT and the BRT are presented in the companion study (arXiv 2607.07961).
+
+<img width="720" height="405" alt="modelsimperfect" src="https://github.com/user-attachments/assets/3d089e2a-7f23-432e-b6ea-bf2bf7008909" />
+
 
 ## The pipeline
 
