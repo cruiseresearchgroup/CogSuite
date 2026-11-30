@@ -4,7 +4,7 @@ Code for the paper *Imperfectly Imperfect: Evaluating Graded Cognitive Diversity
 
 Data release (OSF): https://osf.io/h8d5s/ · Archived on Zenodo (the DOI is in the GitHub release notes and the paper) · Code licence: MIT (`LICENSE`) · Data licence: CC BY 4.0
 
-## What the benchmark tests
+## What the CogSuite benchmark tests
 
 CogSuite asks whether LLM agents that are given a person's profile (demographics and trait scores) reproduce the *graded* variation in how people reason, rather than collapsing toward generic competence. Agents and people answer the same cognition suite:
 
@@ -166,6 +166,17 @@ Raw human free-text and individual-level human data are not part of this release
 ## Citation
 
 Please cite the paper (`.zenodo.json` carries the release metadata) and, when using the bCRT, the BRT or the rubric, the companion study (arXiv 2607.07961).
+
+> ```bibtex
+> @article{weatherhead2026imperfectly,
+>   title     = {Imperfectly Imperfect: Evaluating Graded Cognitive Diversity in LLM Persona Simulations},
+>   author    = {Weatherhead, Sion and Newell, Ben and Belbasis, Aaron and Salim, Flora},
+>   journal   = {Advances in Neural Information Processing Systems},
+>   volume    = {39},
+>   year      = {2026}
+> }
+> ```
+
 
 ## Acknowledgement
 
