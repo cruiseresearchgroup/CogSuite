@@ -182,6 +182,8 @@ Please cite the paper (`.zenodo.json` carries the release metadata) and, when us
 
 Agent-simulation code was generated using the SOCIA-EVO simulator framework.
 
+https://github.com/cruiseresearchgroup/SOCIA-EVO
+
 ## Licence
 
 Code: MIT (`LICENSE`), copyright 2026 Sion Weatherhead, Ben Newell, Aaron Belbasis and Flora Salim. Data release: CC BY 4.0.
