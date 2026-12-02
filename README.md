@@ -21,7 +21,10 @@ Agents are conditioned on profiles taken from people, either each person's own p
 The human sample, the bCRT and the BRT are presented in the companion study (arXiv 2607.07961).
 
 <img width="720" height="405" alt="modelsimperfect" src="https://github.com/user-attachments/assets/3d089e2a-7f23-432e-b6ea-bf2bf7008909" />
-
+<img width="720" height="405" alt="Slide7" src="https://github.com/user-attachments/assets/5621057b-bdfc-4ea4-a852-2b3b1a227433" />
+<img width="720" height="405" alt="Slide8" src="https://github.com/user-attachments/assets/183b378c-e3b2-46f4-9830-ef827d474b91" />
+<img width="720" height="405" alt="Slide9" src="https://github.com/user-attachments/assets/2ebdc30c-447f-43ae-ab6d-00e29190aedf" />
+<img width="720" height="405" alt="Slide10" src="https://github.com/user-attachments/assets/eff6843b-7238-429a-84de-c90ea2e03a29" />
 
 ## The pipeline
 
